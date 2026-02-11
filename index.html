@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#6366f1">
+    <title>Perfect Circle Challenge - Can You Draw a Perfect Circle?</title>
+    <meta name="description"
+        content="Test your circle-drawing skills! Draw the most perfect circle and share your score.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title"> Perfect Circle Challenge</h1>
+            <p class="subtitle">Can you draw a perfect circle?</p>
+        </header>
+
+        <!-- Main Game Area -->
+        <main class="game-area">
+            <!-- Canvas Container -->
+            <div class="canvas-container">
+                <canvas id="drawingCanvas"></canvas>
+                <div id="instruction" class="instruction">
+                    Click and drag to draw a circle
+                </div>
+            </div>
+
+            <!-- Results Panel -->
+            <div id="resultsPanel" class="results-panel hidden">
+                <div class="score-display">
+                    <div class="score-number" id="scoreNumber">0%</div>
+                    <div class="rank-label" id="rankLabel">Try Again!</div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-label">Your Best</div>
+                        <div class="stat-value" id="bestScore">0%</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Attempts</div>
+                        <div class="stat-value" id="attempts">0</div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="button-group">
+                    <button id="retryBtn" class="btn btn-primary">
+                        <span class="btn-icon">🔄</span>
+                        Try Again
+                    </button>
+                    <button id="shareBtn" class="btn btn-secondary">
+                        <span class="btn-icon">📤</span>
+                        Share Score
+                    </button>
+                    <button id="downloadBtn" class="btn btn-secondary">
+                        <span class="btn-icon">💾</span>
+                        Save Image
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with ❤️ using HTML5 Canvas & Vanilla JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
